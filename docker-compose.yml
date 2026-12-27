@@ -1,7 +1,7 @@
-version: "3.8"
+version : "3.8"
 
 services:
-  web :
-      images: "piyushp27/notes-app:latest"
-      prots : 
-          -"8000:8000"
+  web:
+    image: piyushp27/notes-app:latest
+    ports:
+      - "8000:8000"
