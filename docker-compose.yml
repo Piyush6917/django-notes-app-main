@@ -5,3 +5,4 @@ services:
     image: piyushp27/notes-app:latest
     ports:
       - "8000:8000"
+      
